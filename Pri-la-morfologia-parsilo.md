@@ -1,0 +1,1 @@
+Kiel gxi funkcias
