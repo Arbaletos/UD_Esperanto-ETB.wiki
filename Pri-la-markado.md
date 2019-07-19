@@ -41,4 +41,6 @@ Speciale por esperanto ankaŭ estis elpensita sufiĉe granda aro de markoj por k
 * NSN, NSA, NPN, NPA -- substantivo, N en fino signifas Nominativon, A -> akuzativon, S en mezo -> singularecon, P -> pluralecon
 * PROPN, PROPA -- propraj nomoj en nominativo (N) kaj akuzativo (A)
 * ASN, ASA, APN, APA -- adjektivo, gramatikajn informojn same kiel por substantivo
-* DPR..., DPS..., DFT... --verba formo de adjektivo aŭ substantivo
+* ADE, ADD -- adverbo, kutima forma (-e) kaj direktiva forma (-en)
+* DPR..., DPS..., DFT... -- verba aktiva formo de adjektivo, substantivo aŭ adverbo, ĉi marko algluigas al marko de tuta vorto. -ant... -> estanteco, -int... -> estinteco, -ont... -> estonteco
+* SPR..., SPS..., SFT... -- sama afero por pasivaj formoj (-at..., -it..., -ot...)
