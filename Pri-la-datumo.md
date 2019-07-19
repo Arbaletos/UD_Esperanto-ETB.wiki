@@ -6,6 +6,8 @@ La plej grava fonto estas [Tekstaro de Esperanto](https://tekstaro.com/), cxar:
 
 Sed, progrmaro en cxi repozitorio ankaux povas labori kun simplajn tekstojn sed iu markadoajxo, por ekzemple, tekstojn el ["Complete Grammar of Esperanto"](https://www.gutenberg.org/ebooks/7787).
 
+Dume mi nur laboras kun Complete Grammar of Esperanto, Fundamenta Krestomatio kaj Fundamenta Ekzercaro, cxar ili estas suficxe facilaj, sed aliflanke montras la diversajn aplikojn de la lingvo.
+
 Laux XML-formato de Tekstaro, la teksto trovigxas en `<p>` markoj de XML. Krom tio, en la `<p>` ankaux trovigxas cxi tiuj marokj:
 
 *   `<foreign>`, `<name>` -> por alilingvaj frazoj kaj nomoj. La lingvo uzata estas konversita en "xml:lang" atributo de marko. 
