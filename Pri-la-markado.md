@@ -44,3 +44,7 @@ Speciale por esperanto ankaŭ estis elpensita sufiĉe granda aro de markoj por k
 * ADE, ADD -- adverbo, kutima forma (-e) kaj direktiva forma (-en)
 * DPR..., DPS..., DFT... -- verba aktiva formo de adjektivo, substantivo aŭ adverbo, ĉi marko algluigas al marko de tuta vorto. -ant... -> estanteco, -int... -> estinteco, -ont... -> estonteco
 * SPR..., SPS..., SFT... -- sama afero por pasivaj formoj (-at..., -it..., -ot...)
+* VPR, VPS, VFT -- nuna, pasinta kaj futura formoj de verbo
+* VIN -- infinitiva formo de verbo
+* VDM -- dominativa formo de verbo
+* VCN -- konditiva formo de verbo
