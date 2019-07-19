@@ -34,3 +34,11 @@ Aliaj markoj:
 * PUNCT
 * SYM
 * X
+
+###XPOS MARKOJ
+Speciale por esperanto ankaŭ estis elpensita sufiĉe granda aro de markoj por ke vidanto povus tuj kompreni gramatikajn atributojn de simbolo surbaze la informo de ĉi marko.
+
+* NSN, NSA, NPN, NPA -- substantivo, N en fino signifas Nominativon, A -> akuzativon, S en mezo -> singularecon, P -> pluralecon
+* PROPN, PROPA -- propraj nomoj en nominativo (N) kaj akuzativo (A)
+* ASN, ASA, APN, APA -- adjektivo, gramatikajn informojn same kiel por substantivo
+* DPR..., DPS..., DFT... --verba formo de adjektivo aŭ substantivo
