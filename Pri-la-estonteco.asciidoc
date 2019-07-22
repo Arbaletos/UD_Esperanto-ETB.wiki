@@ -1,0 +1,5 @@
+Post aux dum akiro de datumbazoj, ni povas iel uzi KNLL taskoj, datumbazoj, aux modeloj por atingi sukceson. I.e:
+
+http://universaldependencies.org/conll17/ -- tasko pri markado de senmarkita lingvo uzante aliajn lingvojn.
+https://ufal.mff.cuni.cz/udpipe -- UDPipe -- ilo por analizi ekzistantaj datasetoj (necesas datuma en esperanto por trejni)
+https://github.com/stanfordnlp/stanfordnlp -- analologia ilo de stanford
