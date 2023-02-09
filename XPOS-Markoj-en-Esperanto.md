@@ -17,21 +17,68 @@ _fino:_
 * PD -- lativa plurala (Number=Plur|Case=Lat)
 
 
-### ADV
-simple ADV.
+PROPN FEAT NameType
+* Geo (lando)  
+* Prs (persona nomo)  
+* Giv (nomo)  
+* Pat (patra nomo)  
+* Sur (familia nomo)  
+* Nat (nacia nomo)   
+* Com (kompanio aux organizo)
+* Pro (produkto)
+* Oth (Alia)
 
 ### VERB
 VIN -- Infinitivo (VerbForm=Inf)  
 VIM -- Imperativo (Mood=Imp)  
 VKN -- Konditivo (Mood=Cnd)  
 VPR -- Indikativa nuna formo (Mood=Ind|Tense=Pres)  
-VPR -- Indikativa nuna formo (Mood=Ind|Tense=Pres)  
-DPR..., DPS..., DFT... -- verba aktiva formo de adjektivo, substantivo aŭ adverbo, ĉi marko algluigas al marko de tuta vorto. -ant... -> estanteco, -int... -> estinteco, -ont... -> estonteco
-SPR..., SPS..., SFT... -- sama afero por pasivaj formoj (-at..., -it..., -ot...)
-VPR, VPS, VFT -- nuna, pasinta kaj futura formoj de verbo
-VIN -- infinitiva formo de verbo
-VDM -- dominativa formo de verbo
-VCN -- konditiva formo de verbo
+VPS -- Indikativa pasinta formo (Mood=Ind|Tense=Past)  
+VFT -- Indikativa futura formo (Mood=Ind|Tense=Fut)  
+
+-ant, -ont, -int vortoj: havas (Voice=Act), and Tense = (Pres|Fut|Past)
+-at, -ot, -it vortoj: havas (Voice=Pass), and Tense = (Pres|Fut|Past)
+
+### ADV
+Adverboj estas simple ADV. (Sed ekzistas AdvType, kiu estas uzebla).  
+
 ## CLOSED CLASS
 
+### NUM  
+NumForm
+* Word (unu, du, tri)  
+* Digit (1, 2, 3)  
+* Combi (digitoj plus vorto)  
+* Roman (I, II, III)  
+
+NumType (aplikebla al DET, ADJ, ADV)  
+* Card (unu, du, tri)
+* Ord (unua, dua, tria -- ADJ)
+* Mult (duoble, trioble k.t.p. -- ADV)
+* Frac (duono, triono k.t.p. -- NOUN, ADJ)
+
+### PRON, DET
+Person:
+* 0 (oni)
+* 1 (mi, ni)
+* 2 (vi, ci)
+* 3 (li, sxi, gxi, ili)
+
+Poss:Yes (por mi+a, aux mi+es)  
+
+PronType:
+* Prs (personal aux possesive pronomoj)
+* Art (por la)
+* Int (interrogativoj -- kiuj, kiaj)
+* Rel (relativoj -- Int, sed kiel relativo)
+* Dem (demonstrativaj -- tiuj, tiaj, k.t.p.)
+* Tot (kolektivaj pronomoj -- cxiuj, cxiaj k.t.p.)
+* Neg (negativaj pronomoj -- neniuj, neniaj k.t.p.)
+* Ind (indefinitaj pronomoj -- iuj, iaj k.t.p)
+
+Reflex:Yes (pos si, siaj)
+
 ## MISC
+
+
+Ne forgesu "Foreign=Yes", "Typo=Yes"
